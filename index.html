@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Property Hub | Smart Real Estate Marketplace</title>
+    <meta
+      name="description"
+      content="Property Hub is a modern property marketplace inspired by OLX and 99acres with a cleaner UI, safer transactions, and ultra-fast discovery."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="logo" href="#">Property<span>Hub</span></a>
+      <nav>
+        <a href="#listings">Listings</a>
+        <a href="#why-us">Why us</a>
+        <a href="#security">Security</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="topbar-cta">
+        <button class="btn ghost">Sign in</button>
+        <button class="btn primary">Post Property</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="kicker">Low latency • AI assisted • Verified listings</p>
+          <h1>Find, buy, rent, or sell properties faster than ever.</h1>
+          <p>
+            A polished marketplace platform built for trust, speed, and scale.
+            Discover homes, offices, land, and projects with intelligent filters,
+            fraud protection, and transparent pricing.
+          </p>
+
+          <form class="search-box" aria-label="Property search form">
+            <label>
+              Location
+              <input type="text" placeholder="City, area, or pincode" />
+            </label>
+            <label>
+              Type
+              <select>
+                <option>Any property</option>
+                <option>Apartment</option>
+                <option>Villa</option>
+                <option>Commercial</option>
+                <option>Land</option>
+              </select>
+            </label>
+            <label>
+              Budget
+              <select>
+                <option>Any budget</option>
+                <option>Under ₹25L</option>
+                <option>₹25L - ₹75L</option>
+                <option>₹75L - ₹2Cr</option>
+                <option>Above ₹2Cr</option>
+              </select>
+            </label>
+            <button class="btn primary" type="submit">Search now</button>
+          </form>
+
+          <div class="badges">
+            <span>⚡ Sub-100ms page interactions</span>
+            <span>🔒 End-to-end encryption ready</span>
+            <span>🛡️ KYC + listing moderation flow</span>
+          </div>
+        </div>
+
+        <aside class="hero-panel" id="security">
+          <h2>Trust & Security Stack</h2>
+          <ul>
+            <li>Verified seller identity and ownership workflow</li>
+            <li>OTP-secured contact reveal and masked communication</li>
+            <li>Fraud pattern alerts with AI risk scoring</li>
+            <li>Role-based admin dashboard with audit logs</li>
+            <li>GDPR-style privacy controls and secure data lifecycle</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="stats">
+        <article>
+          <h3>2M+</h3>
+          <p>Monthly discovery sessions</p>
+        </article>
+        <article>
+          <h3>300K+</h3>
+          <p>Active verified properties</p>
+        </article>
+        <article>
+          <h3>99.99%</h3>
+          <p>Uptime-ready architecture</p>
+        </article>
+        <article>
+          <h3>24/7</h3>
+          <p>Automated threat monitoring</p>
+        </article>
+      </section>
+
+      <section id="listings" class="listings">
+        <div class="section-head">
+          <h2>Featured properties</h2>
+          <button class="btn ghost">Explore all</button>
+        </div>
+        <div class="cards" id="propertyCards"></div>
+      </section>
+
+      <section id="why-us" class="features">
+        <h2>Advanced platform features for a world-class portal</h2>
+        <div class="feature-grid">
+          <article>
+            <h3>Smart Discovery Engine</h3>
+            <p>
+              Semantic search, map clustering, commute scoring, and locality
+              insights for accurate property recommendations.
+            </p>
+          </article>
+          <article>
+            <h3>Low-Latency Performance</h3>
+            <p>
+              CDN-first content delivery, image optimization, and lazy loading
+              strategy to keep UI responsive even at scale.
+            </p>
+          </article>
+          <article>
+            <h3>Owner + Broker + Builder Workflows</h3>
+            <p>
+              Dedicated dashboards for different user roles with listing boosts,
+              lead tracking, and subscription billing control.
+            </p>
+          </article>
+          <article>
+            <h3>Secure Deal Lifecycle</h3>
+            <p>
+              In-app chat, visit scheduling, document vault, and transaction
+              milestones with tamper-aware activity logs.
+            </p>
+          </article>
+          <article>
+            <h3>Business Intelligence</h3>
+            <p>
+              Price trends, demand heatmaps, campaign attribution, and inventory
+              analytics for better decision making.
+            </p>
+          </article>
+          <article>
+            <h3>Global Ready Foundation</h3>
+            <p>
+              Internationalized UI, multi-currency support, and accessibility
+              standards for broad adoption.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta" id="contact">
+        <h2>Launch your next-gen property marketplace</h2>
+        <p>
+          This front-end starter demonstrates premium UI/UX direction for a
+          complete Property Hub platform. It is designed to be connected with a
+          secure backend, compliance workflows, and production DevSecOps.
+        </p>
+        <div class="cta-buttons">
+          <button class="btn primary">Request Demo</button>
+          <button class="btn ghost">See Architecture Checklist</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 PropertyHub. Built for trust, speed, and scale.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
